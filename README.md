@@ -9,4 +9,4 @@ This project implements a state-of-the-art workflow to decode the evolutionary h
 
 For more details about this methodology, please visit the [tutorial](https://github.com/cassiabitencourt/Signal-based-phylogeny/wiki/workflow).
 
-Citation: Bitencourt, C. & al. (2026). Applying a signal-based phylogenomic approach across the Angiosperms353 loci to understand recalcitrant nodes in Apocynaceae [Dataset on Zenodo](https://doi.org/10.5281/zenodo.24784932). In Taxon.
+Citation: Bitencourt, C. & al. (2026). Applying a signal-based phylogenomic approach across the Angiosperms353 loci to understand recalcitrant nodes in Apocynaceae. TAXON. [Dataset on Zenodo](https://doi.org/10.5281/zenodo.24784932).
